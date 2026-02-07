@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "bloom-filter",
+    "skip-list",
+    "consistent-hashing",
+    "count-min-sketch",
+    "lsm-tree",
+]
+
+[workspace.dependencies]
+rand = "0.8"
+criterion = "0.5"
+xxhash-rust = { version = "0.8", features = ["xxh3"] }

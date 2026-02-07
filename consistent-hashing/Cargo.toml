@@ -1,0 +1,16 @@
+[package]
+name = "consistent-hashing"
+version = "0.1.0"
+edition = "2021"
+description = "Consistent hashing implementation based on Karger et al. (1997)"
+
+[dependencies]
+xxhash-rust = { workspace = true }
+
+[dev-dependencies]
+rand = { workspace = true }
+criterion = { workspace = true }
+
+[[bench]]
+name = "hashing_bench"
+harness = false

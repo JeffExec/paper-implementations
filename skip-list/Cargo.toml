@@ -1,0 +1,15 @@
+[package]
+name = "skip-list"
+version = "0.1.0"
+edition = "2021"
+description = "Skip list implementation based on Pugh (1990)"
+
+[dependencies]
+rand = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+
+[[bench]]
+name = "skiplist_bench"
+harness = false

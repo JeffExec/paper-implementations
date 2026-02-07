@@ -1,0 +1,17 @@
+[package]
+name = "lsm-tree"
+version = "0.1.0"
+edition = "2021"
+description = "LSM Tree implementation based on LevelDB/RocksDB design"
+
+[dependencies]
+xxhash-rust = { workspace = true }
+rand = { workspace = true }
+
+[dev-dependencies]
+criterion = { workspace = true }
+tempfile = "3"
+
+[[bench]]
+name = "lsm_bench"
+harness = false

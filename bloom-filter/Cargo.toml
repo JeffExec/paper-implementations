@@ -1,0 +1,16 @@
+[package]
+name = "bloom-filter"
+version = "0.1.0"
+edition = "2021"
+description = "Bloom filter implementation based on Bloom (1970)"
+
+[dependencies]
+xxhash-rust = { workspace = true }
+
+[dev-dependencies]
+rand = { workspace = true }
+criterion = { workspace = true }
+
+[[bench]]
+name = "bloom_bench"
+harness = false
